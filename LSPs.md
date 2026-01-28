@@ -6,15 +6,16 @@ Setup guides for individual language servers. Each page covers installation and 
 
 | Language(s) | Page | Server |
 |-------------|------|--------|
-| CSS, HTML, JSON | [CSS-HTML-JSON](lsp/CSS-HTML-JSON) | vscode-langservers-extracted |
-| Go | [Go](lsp/Go) | gopls |
-| JavaScript | [JavaScript](lsp/JavaScript) | typescript-language-server |
-| Julia | [Julia](lsp/Julia) | LanguageServer.jl |
-| PHP | [PHP](lsp/PHP) | intelephense |
-| Python | [Python](lsp/Python) | pyright |
-| Rust | [Rust](lsp/Rust) | rust-analyzer |
-| Shell (Bash) | [Shell](lsp/Shell) | bash-language-server |
-| TypeScript | [TypeScript](lsp/TypeScript) | typescript-language-server |
+| CSS, HTML, JSON | [CSS-HTML-JSON](lsp/CSS-HTML-JSON.md) | vscode-langservers-extracted |
+| Go | [Go](lsp/Go.md) | gopls |
+| JavaScript | [JavaScript](lsp/JavaScript.md) | typescript-language-server |
+| Julia | [Julia](lsp/Julia.md) | LanguageServer.jl |
+| PHP | [PHP](lsp/PHP.md) | intelephense |
+| Python | [Python](lsp/Python.md) | pyright |
+| Rust | [Rust](lsp/Rust.md) | rust-analyzer |
+| Shell (Bash) | [Shell](lsp/Shell.md) | bash-language-server |
+| Termux & Packaging | [Termux](lsp/Termux.md) | termux-language-server |
+| TypeScript | [TypeScript](lsp/TypeScript.md) | typescript-language-server |
 
 ## Contributing
 
