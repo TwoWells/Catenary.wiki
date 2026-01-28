@@ -21,7 +21,7 @@ Setup guides for individual language servers. Each page covers installation and 
 
 Want to add a language?
 
-1. Create `lsp/YourLanguage.md` following the template below
+1. Create `YourLanguage.md` (at the root) following the template below
 2. Add a row to the table above
 3. Submit a PR
 
