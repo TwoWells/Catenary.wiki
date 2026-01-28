@@ -11,7 +11,7 @@
 ## 🛠️ [Language Servers](LSPs)
 
 <details>
-  <summary><h3>Supported Languages</h3></summary>
+  <summary><b>Supported Languages</b></summary>
   <ul>
     <li><a href="CSS-HTML-JSON">CSS/HTML/JSON</a></li>
     <li><a href="Go">Go</a></li>
