@@ -5,3 +5,4 @@
 - [Install](Install)
 - [Config](Config)
 - [LSPs](LSPs)
+- [License](License)
