@@ -50,9 +50,10 @@ Current version: **v0.3.1** ("Observability & CD")
 
 Composite tools that provide high-value context beyond raw LSP calls.
 
-- [ ] **Auto-Fix:** Add `catenary_apply_quickfix` tool (chains `codeAction` +
+- [x] **Auto-Fix:** Add `catenary_apply_quickfix` tool (chains `codeAction` +
       `workspaceEdit` application)
-- [ ] **Codebase Map:** Add `catenary_codebase_map` to generate a high-level
+
+- [x] **Codebase Map:** Add `catenary_codebase_map` to generate a high-level
       semantic tree of the project (synthesized from file walk +
       `documentSymbol`)
 
