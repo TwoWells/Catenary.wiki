@@ -6,16 +6,18 @@
 - [Config](Config)
 - <details>
     <summary><b><a href="LSPs">LSPs</a></b></summary>
-  - [CSS/HTML/JSON](CSS-HTML-JSON)
-  - [Go](Go)
-  - [JavaScript](JavaScript)
-  - [Julia](Julia)
-  - [PHP](PHP)
-  - [Python](Python)
-  - [Rust](Rust)
-  - [Shell](Shell)
-  - [Termux](Termux)
-  - [TypeScript](TypeScript)
+    <ul>
+      <li><a href="CSS-HTML-JSON">CSS/HTML/JSON</a></li>
+      <li><a href="Go">Go</a></li>
+      <li><a href="JavaScript">JavaScript</a></li>
+      <li><a href="Julia">Julia</a></li>
+      <li><a href="PHP">PHP</a></li>
+      <li><a href="Python">Python</a></li>
+      <li><a href="Rust">Rust</a></li>
+      <li><a href="Shell">Shell</a></li>
+      <li><a href="Termux">Termux</a></li>
+      <li><a href="TypeScript">TypeScript</a></li>
+    </ul>
   </details>
 
 - [Roadmap](Roadmap)
