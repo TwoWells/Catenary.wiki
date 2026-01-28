@@ -26,37 +26,37 @@ Want to add a language?
 
 ### Template
 
-```markdown
+````markdown
 # YourLanguage
 
 ## Install
 
 ### macOS
-\`\`\`bash
+```bash
 # install command
-\`\`\`
+```
 
 ### Linux
-\`\`\`bash
+```bash
 # install command
-\`\`\`
+```
 
 ### Windows
-\`\`\`bash
+```bash
 # install command
-\`\`\`
+```
 
 ## Config
 
 Add to `~/.config/catenary/config.toml`:
 
-\`\`\`toml
+```toml
 [server.yourlanguage]
 command = "your-language-server"
 args = ["--stdio"]
-\`\`\`
+```
 
 ## Notes
 
 Any gotchas, tips, or links to official docs.
-```
+````
