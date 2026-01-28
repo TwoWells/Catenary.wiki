@@ -4,9 +4,8 @@
 - [Overview](Overview)
 - [Install](Install)
 - [Config](Config)
-<details>
-  <summary><b><a href="LSPs">LSPs</a></b></summary>
-
+- <details>
+    <summary><b><a href="LSPs">LSPs</a></b></summary>
   - [CSS/HTML/JSON](CSS-HTML-JSON)
   - [Go](Go)
   - [JavaScript](JavaScript)
@@ -17,6 +16,7 @@
   - [Shell](Shell)
   - [Termux](Termux)
   - [TypeScript](TypeScript)
-</details>
+  </details>
+
 - [Roadmap](Roadmap)
 - [License](License)
