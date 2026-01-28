@@ -8,6 +8,7 @@ Welcome to the Catenary wiki — your guide to bringing IDE-quality code intelli
 - **[Install](Install)** — Get Catenary running
 - **[Config](Config)** — Configure your language servers
 - **[LSPs](LSPs)** — Language server setup guides
+- **[Roadmap](Roadmap)** — What's next for Catenary
 - **[License](License)** — GPL-3.0 and commercial options
 
 ## What is Catenary?
