@@ -4,17 +4,19 @@
 - [Overview](Overview)
 - [Install](Install)
 - [Config](Config)
-- [LSPs](LSPs)
-  - **Languages**
-    - [CSS/HTML/JSON](CSS-HTML-JSON)
-    - [Go](Go)
-    - [JavaScript](JavaScript)
-    - [Julia](Julia)
-    - [PHP](PHP)
-    - [Python](Python)
-    - [Rust](Rust)
-    - [Shell](Shell)
-    - [Termux](Termux)
-    - [TypeScript](TypeScript)
+<details>
+  <summary><b><a href="LSPs">LSPs</a></b></summary>
+
+  - [CSS/HTML/JSON](CSS-HTML-JSON)
+  - [Go](Go)
+  - [JavaScript](JavaScript)
+  - [Julia](Julia)
+  - [PHP](PHP)
+  - [Python](Python)
+  - [Rust](Rust)
+  - [Shell](Shell)
+  - [Termux](Termux)
+  - [TypeScript](TypeScript)
+</details>
 - [Roadmap](Roadmap)
 - [License](License)
