@@ -63,6 +63,12 @@ Composite tools that provide high-value context beyond raw LSP calls.
 - [ ] Support `DocumentChange` operations (create/rename/delete) in
       `apply_workspace_edit`
 - [ ] Update documentation
+- [ ] **Batch Operations:** Allow querying hover/definition/references for
+      multiple positions in a single call to reduce round-trips
+- [ ] **References with Context:** Add option to `lsp_references` that includes
+      surrounding lines (e.g., `-C 3`) for each result
+- [ ] **Multi-file Diagnostics:** Check diagnostics across multiple files in one
+      call (useful after multi-file edits)
 
 ---
 

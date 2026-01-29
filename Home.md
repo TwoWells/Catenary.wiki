@@ -1,10 +1,12 @@
 # Catenary Documentation
 
-Welcome to the Catenary wiki — your guide to bringing IDE-quality code intelligence to AI coding assistants.
+Welcome to the Catenary wiki — your guide to bringing IDE-quality code
+intelligence to AI coding assistants.
 
 ## Quick Links
 
 - **[Overview](Overview)** — What Catenary is and what it does
+- **[AI Agents](AI-Agents)** — Guide for AI assistants using Catenary
 - **[Install](Install)** — Get Catenary running
 - **[Config](Config)** — Configure your language servers
 - **[LSPs](LSPs)** — Language server setup guides
@@ -13,7 +15,11 @@ Welcome to the Catenary wiki — your guide to bringing IDE-quality code intelli
 
 ## What is Catenary?
 
-Catenary bridges [MCP](https://modelcontextprotocol.io/) (Model Context Protocol) and [LSP](https://microsoft.github.io/language-server-protocol/) (Language Server Protocol), giving AI assistants like Claude access to real IDE features: hover docs, go-to-definition, find references, diagnostics, completions, rename, and more.
+Catenary bridges [MCP](https://modelcontextprotocol.io/) (Model Context
+Protocol) and [LSP](https://microsoft.github.io/language-server-protocol/)
+(Language Server Protocol), giving AI assistants like Claude access to real IDE
+features: hover docs, go-to-definition, find references, diagnostics,
+completions, rename, and more.
 
 ## Getting Started
 
