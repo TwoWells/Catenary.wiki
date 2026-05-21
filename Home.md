@@ -1,7 +1,7 @@
 # Catenary Documentation
 
 > **This wiki is deprecated.** Documentation has moved to
-> **[markwells-dev.github.io/catenary](https://markwells-dev.github.io/catenary/)**.
+> **[markwells-dev.github.io/catenary](https://twowells.github.io/Catenary/)**.
 
 ## Quick Links
 
